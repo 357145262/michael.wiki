@@ -7,6 +7,10 @@
           period: 20
 spring.redis.jedis.pool.test-while-idle=true
 
+2.重置连接池
+ lettuceConnectionFactory.initConnection();
+ lettuceConnectionFactory.resetConnection();`等获取、初始化、重置连接的方法
+
 # 查看当前连接数
 127.0.0.1:6379> info clients
 # Clients
