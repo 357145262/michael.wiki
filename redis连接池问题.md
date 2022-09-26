@@ -62,4 +62,8 @@ config set tcp-keepalive 60
         redisTemplate.afterPropertiesSet();
         return redisTemplate;
     }
------------------------------------
+
+https://developer.aliyun.com/article/917587
+
+配置建议
+https://support.huaweicloud.com/intl/zh-cn/dcs_faq/dcs-faq-211230001.html
